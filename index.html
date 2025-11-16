@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoLoc - Location de Voitures</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">Auto<span>Loc</span></a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#vehicules">Véhicules</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <div class="user-actions">
+                <a href="#connexion">Connexion</a>
+                <a href="#inscription" class="btn">Inscription</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Louez la voiture de vos rêves</h1>
+                <p>Des véhicules de qualité à des prix compétitifs</p>
+                
+                <div class="search-form">
+                    <div class="form-group">
+                        <label for="lieu">Lieu de retrait</label>
+                        <input type="text" id="lieu" placeholder="Où souhaitez-vous récupérer le véhicule?">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="date-depart">Date de départ</label>
+                        <input type="date" id="date-depart">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="date-retour">Date de retour</label>
+                        <input type="date" id="date-retour">
+                    </div>
+                    
+                    <button class="btn btn-accent">Rechercher</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Véhicules Populaires -->
+    <section class="popular-vehicles" id="vehicules">
+        <div class="container">
+            <h2>Véhicules populaires</h2>
+            
+            <div class="vehicles-grid">
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <img src="https://via.placeholder.com/300x200?text=Renault+Clio" alt="Renault Clio">
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>Renault Clio</h3>
+                        <div class="vehicle-details">
+                            <span>Essence</span>
+                            <span>5 places</span>
+                        </div>
+                        <div class="vehicle-price">
+                            <span class="price">35€</span>
+                            <span class="period">/ jour</span>
+                        </div>
+                        <button class="btn">Réserver</button>
+                    </div>
+                </div>
+                
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <img src="https://via.placeholder.com/300x200?text=Peugeot+208" alt="Peugeot 208">
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>Peugeot 208</h3>
+                        <div class="vehicle-details">
+                            <span>Diesel</span>
+                            <span>5 places</span>
+                        </div>
+                        <div class="vehicle-price">
+                            <span class="price">32€</span>
+                            <span class="period">/ jour</span>
+                        </div>
+                        <button class="btn">Réserver</button>
+                    </div>
+                </div>
+                
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <img src="https://via.placeholder.com/300x200?text=Volkswagen+Golf" alt="Volkswagen Golf">
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>Volkswagen Golf</h3>
+                        <div class="vehicle-details">
+                            <span>Essence</span>
+                            <span>5 places</span>
+                        </div>
+                        <div class="vehicle-price">
+                            <span class="price">40€</span>
+                            <span class="period">/ jour</span>
+                        </div>
+                        <button class="btn">Réserver</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <a href="#" class="btn">Voir tous les véhicules</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2>Nos services</h2>
+            
+            <div class="services-grid">
+                <div class="service-item">
+                    <div class="service-icon">🚗</div>
+                    <h3>Livraison gratuite</h3>
+                    <p>Nous livrons votre véhicule où vous voulez, sans frais supplémentaires.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">🛡️</div>
+                    <h3>Assurance incluse</h3>
+                    <p>Toutes nos locations incluent une assurance complète pour votre tranquillité d'esprit.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">📞</div>
+                    <h3>Assistance 24h/24</h3>
+                    <p>Notre équipe est disponible à tout moment pour vous aider en cas de besoin.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">🔄</div>
+                    <h3>Annulation flexible</h3>
+                    <p>Annulez votre réservation jusqu'à 24h avant sans frais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>Ce que disent nos clients</h2>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Service excellent et véhicule en parfait état. Je recommande vivement!"</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👤</div>
+                        <div class="author-info">
+                            <h4>Marie D.</h4>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Processus de réservation simple et rapide. Le véhicule était impeccable."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👤</div>
+                        <div class="author-info">
+                            <h4>Pierre L.</h4>
+                            <div class="rating">★★★★☆</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-content">
+                        <p>"Assistance client réactive et professionnelle. Très satisfait de mon expérience."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👤</div>
+                        <div class="author-info">
+                            <h4>Sophie M.</h4>
+                            <div class="rating">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AutoLoc</h3>
+                    <p>Votre partenaire de confiance pour la location de véhicules.</p>
+                    <div class="social-links">
+                        <a href="#">FB</a>
+                        <a href="#">IG</a>
+                        <a href="#">TW</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#vehicules">Véhicules</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Informations</h4>
+                    <ul>
+                        <li><a href="#">À propos</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>📞 01 23 45 67 89</li>
+                        <li>✉️ contact@autoloc.fr</li>
+                        <li>📍 123 Avenue des Champs, Paris</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 AutoLoc. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
